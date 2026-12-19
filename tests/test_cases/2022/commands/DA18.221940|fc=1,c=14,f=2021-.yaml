@@ -4,5 +4,5 @@ test_cases:
     ESC_TFT: 6
   response: 142AF118046219402E
 - expected_values:
-    ESC_TFT: 77
-  response: 142AF1180462194075
+    ESC_TFT: 81
+  response: 142AF1180462194079
