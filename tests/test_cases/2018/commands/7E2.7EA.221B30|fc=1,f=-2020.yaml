@@ -21,3 +21,12 @@ test_cases:
 - expected_values:
     ESC_CURRENT_GEAR: 6
   response: 7EA04621B3009
+- expected_values:
+    ESC_CURRENT_GEAR: 7
+  response: 7EA04621B300A
+- expected_values:
+    ESC_CURRENT_GEAR: 8
+  response: 7EA04621B300B
+- expected_values:
+    ESC_CURRENT_GEAR: 9
+  response: 7EA04621B300C
